@@ -15,17 +15,21 @@ dependencies:
 
   flutter:
     sdk: flutter
+
   intl: # You must keep the name 'intl' to override the default dependency
     git:
       url: https://github.com/DowranRowshenow/i18n_tk.git
       # Specify the subdirectory where the pubspec.yaml lives inside the monorepo
       path: pkgs/intl
-      ref: main
+      ref: i18n_tk_v1.0.0
   path: 1.9.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
+flutter:
+  generate: true
 
 executables:
   # The user command: flutter pub run your_localizations_plugin:gen-l10n-tk

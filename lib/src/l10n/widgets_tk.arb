@@ -12,6 +12,7 @@
   "shareButtonLabel": "Paýlaş",
   "pasteButtonLabel": "Ýelimle",
   "selectAllButtonLabel": "Hemmesini saýla",
-  "searchResultsFound": "Gözleg netijesi tapyldy",
-  "noResultsFound": "Gözleg netijesi tapylmady"
+  "searchResultsFound": "Netije tapyldy",
+  "noResultsFound": "Netije tapylmady",
+  "radioButtonUnselectedLabel": "Saýlanmady"
 }
